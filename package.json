@@ -1,0 +1,38 @@
+{
+  "name": "pst-reader",
+  "version": "1.0.0-beta.1",
+  "description": "CLI tool to read data from Microsoft Outlook PST files",
+  "main": "dist/index.js",
+  "bin": {
+    "pst-reader": "./dist/bin/pst-reader.cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "npm run build && node dist/bin/pst-reader.cli.js",
+    "dev": "ts-node src/bin/pst-reader.cli.ts",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "clean": "rimraf dist",
+    "prebuild": "npm run clean"
+  },
+  "keywords": [
+    "pst",
+    "outlook",
+    "task",
+    "cli",
+    "parser"
+  ],
+  "author": "Tobias Graf",
+  "dependencies": {
+    "commander": "^11.1.0",
+    "pst-extractor": "^1.11.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.9.0",
+    "typescript": "^5.2.2",
+    "ts-node": "^10.9.1",
+    "rimraf": "^5.0.5"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
