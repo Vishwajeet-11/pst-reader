@@ -316,6 +316,9 @@ export class PstTaskExportService {
     const completed = PstUtils.mapTaskStatusToCompleted(pstTask.taskStatus);
     const dateCompleted = completed ? PstUtils.formatDateToISOString(pstTask.taskDateCompleted) : undefined;
 
+    // TODO:
+    // Here the PST task body should be accessed and processed as needed.
+
     // Debug logging for category extraction
     if (this.verbose) {
       this.debug(`Task "${title}" - Folder path: [${folderPath.join(' > ')}] → Category: "${category || '(empty)'}"`);
